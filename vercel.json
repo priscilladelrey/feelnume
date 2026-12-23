@@ -1,4 +1,26 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/hrt-men",
+      "destination": "/hormone-health",
+      "permanent": true
+    },
+    {
+      "source": "/hrt-women",
+      "destination": "/hormone-health",
+      "permanent": true
+    },
+    {
+      "source": "/sexual-health-men",
+      "destination": "/sexual-health",
+      "permanent": true
+    },
+    {
+      "source": "/sexual-health-women",
+      "destination": "/sexual-health",
+      "permanent": true
+    }
+  ]
 }
